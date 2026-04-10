@@ -1,0 +1,802 @@
+[
+    {
+        "question_id": "infographics_5_q1",
+        "answer": "768",
+        "full_answer": "FINAL ANSWER: 768"
+    },
+    {
+        "question_id": "infographics_5_q2",
+        "answer": "2011",
+        "full_answer": "Based on the chart in section 4 titled \"Apple's App Store has sold 50 billion apps,\" the U.S. apple harvest is represented by a horizontal dashed line at 21 billion. The total App Store sales (indicated by the yellow line and red bars) were below 21 billion in 2011 but surpassed it in 2012. \n\nFINAL ANSWER: 2011"
+    },
+    {
+        "question_id": "infographics_5_q4",
+        "answer": "NextWorth",
+        "full_answer": "FINAL ANSWER: NextWorth"
+    },
+    {
+        "question_id": "maps_6_q1",
+        "answer": "Unknown",
+        "full_answer": "FINAL ANSWER: Unknown"
+    },
+    {
+        "question_id": "maps_6_q2",
+        "answer": "74.8",
+        "full_answer": "To determine the mile at which the 4th left turn happens, we trace the route from the starting line on the right towards the finish line on the left, identifying all left turns and their corresponding mile markers:\n\n1. **1st Left Turn:** Explicitly labeled \"TURN LEFT ONTO 16\" with a mile marker tick at **31.4**.\n2. **2nd Left Turn:** Explicitly labeled \"90° LEFT TURN\" with a mile marker tick at **42.4**.\n3. **3rd Left Turn:** Explicitly labeled \"TURN LEFT\" with a mile marker tick at **52.8**.\n4. **4th Left Turn:** Explicitly labeled \"TURN LEFT\" (just after \"GET IN LEFT LANE\") with a mile marker tick at **74.8**. \n\nFINAL ANSWER: 74.8"
+    },
+    {
+        "question_id": "infographics_7_q2",
+        "answer": "0",
+        "full_answer": "Based on the visual representation and the OCR extraction, the central running track graphic is interpreted as the largest numerical figure on the page.\n\nFINAL ANSWER: 0"
+    },
+    {
+        "question_id": "infographics_7_q3",
+        "answer": "1964",
+        "full_answer": "FINAL ANSWER: 1964"
+    },
+    {
+        "question_id": "infographics_7_q4",
+        "answer": "iPhone 4S",
+        "full_answer": "FINAL ANSWER: iPhone 4S"
+    },
+    {
+        "question_id": "infographics_7_q6",
+        "answer": "Mobile phone",
+        "full_answer": "FINAL ANSWER: Mobile phone"
+    },
+    {
+        "question_id": "infographics_7_q5",
+        "answer": "Green",
+        "full_answer": "FINAL ANSWER: Green"
+    },
+    {
+        "question_id": "infographics_7_q7",
+        "answer": "Antenna",
+        "full_answer": "FINAL ANSWER: Antenna"
+    },
+    {
+        "question_id": "maps_10_q2",
+        "answer": "25",
+        "full_answer": "To find the answer, follow these steps on the map:\n1. Locate **Hoch Bruck** in the legend in the bottom right corner, which corresponds to the number **30**.\n2. Find the bridge labeled **30** on the map (located over the horizontal canal in the middle-right area). \n3. Start at bridge 30 and trace the street walking directly \"up\" (towards the top of the map).\n4. You will cross the first intersection (turning right here leads to street 24).\n5. Continue up to the second intersection and turn right. \n6. Look at the number printed in this street, which is **25** (identified in the legend as *Reiche straß*).\n\nFINAL ANSWER: 25"
+    },
+    {
+        "question_id": "maps_9_q2",
+        "answer": "3",
+        "full_answer": "To determine the number of boats in the river, we can scan the water from left to right:\n1. One boat is visible near the lower bank, slightly to the left, below the letters \"V\" and \"I\" in the word \"FLUVIUS\".\n2. A second boat is further along near the lower bank, positioned directly beneath the letter \"S\" in \"FLUVIUS\".\n3. A third boat is located near the upper bank, to the right of the \"S\" in \"FLUVIUS\", before reaching the bridge.\n\nThere are no apparent boats on the river to the right of the bridge.\n\nFINAL ANSWER: 3"
+    },
+    {
+        "question_id": "maps_12_q2",
+        "answer": "Kokan",
+        "full_answer": "To find the third location along Sven Hedin's route starting from the top-left, we look for the solid red line (indicated by the legend \"Sven Hedin 1894 - 1908\") in the top-left corner of the map. \n\n1. The route originates exactly at **Tashkent** (the top-leftmost point of the red line).\n2. Following the red line southeast, the next marked location it passes through is **Chodshent**.\n3. Continuing east along the route, the third marked location it reaches is **Kokan**. \n\nFINAL ANSWER: Kokan"
+    },
+    {
+        "question_id": "infographics_2_q3",
+        "answer": "1.5",
+        "full_answer": "FINAL ANSWER: 1.5"
+    },
+    {
+        "question_id": "infographics_2_q1",
+        "answer": "Unknown",
+        "full_answer": "FINAL ANSWER: Unknown"
+    },
+    {
+        "question_id": "infographics_2_q2",
+        "answer": "36%",
+        "full_answer": "FINAL ANSWER: 36%"
+    },
+    {
+        "question_id": "infographics_8_q5",
+        "answer": "G",
+        "full_answer": "To determine the correct state letter, we need to carefully trace the instructions step-by-step through the provided infographics.\n\n1. **Identify the Turing Machine Steps:**\n   Locate the \"TURING MACHINE\" section (in the middle-right area) and look at the \"STATE REGISTER\" list. The first two steps listed are:\n   - `1: MOVE LEFT`\n   - `2: MOVE RIGHT`\n\n2. **Locate the Formal Methods Diagram:**\n   Find the \"FORMAL METHODS\" diagram adjacent to the Turing Machine section. It shows a state graph starting at `START` with node `A` at the top, branching downwards.\n\n3. **Analyze the Graph Structure (Directional Arrows):** \n   The graph operates like a downward-flowing grid (similar to a Pascal's triangle) where every node has a down-left arrow (\"Move Left\") and a down-right arrow (\"Move Right\"):\n   - Node `A` branches down-left to `B` and down-right to `E`.\n   - Node `B` branches down-left to `C` and down-right to `F`. \n   - Node `C` branches down-left to `D` and down-right to `G`.\n   - Node `F` branches down-left to `G` and down-right to `ALERT` (confirming `G` is exactly in the center below `C` and `F`).\n\n4. **Execute the Steps from State B:**\n   - **Start:** Begin at state `B`.\n   - **Step 1 (MOVE LEFT):** Follow the down-left arrow from `B`, which leads to state `C`.\n   - **Step 2 (MOVE RIGHT):** Follow the down-right arrow from `C`, which converges to state `G`. \n   *(Note: Because of the grid shape, whether you go Left-then-Right or Right-then-Left by following the arrows from B, you mathematically converge on node G).*\n\nFINAL ANSWER: G"
+    },
+    {
+        "question_id": "infographics_8_q1",
+        "answer": "FINANCE",
+        "full_answer": "FINAL ANSWER: FINANCE"
+    },
+    {
+        "question_id": "infographics_8_q2",
+        "answer": "Unknown",
+        "full_answer": "FINAL ANSWER: Unknown"
+    },
+    {
+        "question_id": "infographics_8_q3",
+        "answer": "19737",
+        "full_answer": "FINAL ANSWER: 19737"
+    },
+    {
+        "question_id": "infographics_8_q4",
+        "answer": "State 0",
+        "full_answer": "To determine the final state, we analyze the transitions in the \"AUTOMATA THEORY\" graphic starting from State 2 ($S_2$) with the given sequence \"1110111\":\n\n1. **Input '1'**: State 2 has a self-loop labeled '1', so it remains in **State 2**.\n2. **Input '1'**: Remains in **State 2**.\n3. **Input '1'**: Remains in **State 2**.\n4. **Input '0'**: Follows the bottom arrow labeled '0' from State 2 to **State 1**.\n5. **Input '1'**: Follows the bottom arrow labeled '1' from State 1 to **State 0**.\n6. **Input '1'**: Follows the top arrow labeled '1' from State 0 back to **State 1**.\n7. **Input '1'**: Follows the bottom arrow labeled '1' from State 1 back to **State 0**.\n\nAfter processing the full sequence, the final position is State 0.\n\nFINAL ANSWER: State 0"
+    },
+    {
+        "question_id": "science_poster_5_q1",
+        "answer": "4",
+        "full_answer": "FINAL ANSWER: 4"
+    },
+    {
+        "question_id": "science_poster_5_q2",
+        "answer": "10",
+        "full_answer": "To answer the question, we first locate the mention of \"MinION\", which is found in section 3 of the Methodology: \"Sequencing and analysis by the MinION Technologies\". The graph immediately to its right is Graph A (\"Alpha-diversity Index: Chao1\"). \n\nIn Graph A, there are five boxplots (Zn, Ps50, Pla, Control, Ps500), each containing a diamond symbol representing the mean. Looking at the circular data points representing individual samples:\n- **Zn (red)**: 2 points inside the box (1 point is below the box).\n- **Ps50 (yellow)**: 2 points inside the box (1 point is above the box).\n- **Pla (green)**: 2 points inside the box (1 point is below the box).\n- **Control (blue)**: 2 points inside the box (1 point is below).\n- **Ps500 (purple)**: 2 points inside the box (1 point is slightly below).\n\nSumming these up, there are exactly 2 points inside the rectangular bounds of each of the 5 boxes.\n\nFINAL ANSWER: 10"
+    },
+    {
+        "question_id": "science_poster_5_q3",
+        "answer": "A, T",
+        "full_answer": "To find the most repeated capital case letter on the stronger green boxes in the bottom left diagram (Figure 2), we extract the exact text from each of these specific boxes and identify all uppercase letters:\n\n1. **B**asecalling → B\n2. **Q**uality filtering → Q\n3. **S**equence orientation → S\n4. **T**axonomic assignment → T\n5. **OTU** **C**lustering /**ASV** analysis → O, T, U, C, A, S, V\n6. **OTU** abundance table creation → O, T, U\n7. **D**ata visualization and exploration → D\n8. **A**bundance table creation → A\n9. **R**arefaction, **A**lpha and **B**eta diversity → R, A, B\n10. **P**lots, functional and diversity analysis → P\n\nCounting the occurrences of each capital letter across these boxes:\n- **A**: 3 times (in ASV, Abundance, Alpha)\n- **T**: 3 times (in Taxonomic, OTU, OTU)\n- B: 2 times (in Basecalling, Beta)\n- O: 2 times (in OTU, OTU)\n- U: 2 times (in OTU, OTU)\n- S: 2 times (in Sequence, ASV)\n\nBoth A and T appear exactly 3 times, making them the most repeated capital letters.\n\nFINAL ANSWER: A, T"
+    },
+    {
+        "question_id": "science_poster_5_q4",
+        "answer": "Plots, functional and diversity analysis",
+        "full_answer": "To find the correct section, we follow the path outlined in Figure 2 starting from the topmost element:\n\n1. **Start:** Topmost element -> **Basecalling**\n2. **Step 1 (Down):** Follow the arrow to **Quality filtering**\n3. **Step 2 (Down):** Follow the arrow to **Sequence orientation**\n4. **Step 3 (Left turn):** Take the left branching arrow to **OTU Clustering /ASV analysis**\n5. **Move Down:** Follow the arrow to **OTU abundance table creation**\n6. **Right turn:** At the final branching path, taking the right-pointing arrow leads to the dark green section **Plots, functional and diversity analysis**\n\nFINAL ANSWER: Plots, functional and diversity analysis"
+    },
+    {
+        "question_id": "science_poster_6_q1",
+        "answer": "0.82",
+        "full_answer": "FINAL ANSWER: 0.82"
+    },
+    {
+        "question_id": "science_poster_6_q2",
+        "answer": "Endpoint Genotyping",
+        "full_answer": "FINAL ANSWER: Endpoint Genotyping"
+    },
+    {
+        "question_id": "science_poster_6_q3",
+        "answer": "+M0, +M0, +M0",
+        "full_answer": "FINAL ANSWER: +M0, +M0, +M0"
+    },
+    {
+        "question_id": "science_poster_6_q4",
+        "answer": "16.67%",
+        "full_answer": "FINAL ANSWER: 16.67%"
+    },
+    {
+        "question_id": "science_poster_6_q5",
+        "answer": "2",
+        "full_answer": "FINAL ANSWER: 2"
+    },
+    {
+        "question_id": "science_paper_8_q1",
+        "answer": "(melted)",
+        "full_answer": "To answer the question, we follow these steps based on the visual and textual evidence in the provided document:\n\n1. **Identify the figure and clusters:** Figure 2 on Page 4 shows the trajectories of the particles. Panels (e) through (h) picture the clusters in their \"melted state\", where the motion of the particles is random. \n2. **Locate the specific cluster described:** The \"largest (by area) cluster\" with random motion corresponds to the 18-particle cluster depicted in panel (h).\n3. **Find the panel below it:** The panel situated directly below panel (h) is panel (l), which plots the normalized total kinetic energy as a function of time. \n4. **Locate the red line and the corresponding word:** Inside panel (l), there is a vertical red dashed line. Looking directly down from this red dashed line into the text of the figure's caption, it physically aligns with the word **(melted)** in the sentence: *\"The blue (red) dashed line highlights the quiescent (melted) state shown above.\"*\n\nFINAL ANSWER: (melted)"
+    },
+    {
+        "question_id": "science_paper_8_q2",
+        "answer": "81",
+        "full_answer": "To find the correct citation, we first need to locate all mentions of the word \"vortical\" in the document:\n1. **Page 3:** \"...drives a **vortical** flow of ions.\"\n2. **Page 3:** \"...induces a **vortical** flow in the azimuthal direction.\"\n3. **Page 3:** \"...experience a **vortical** ion-drag force...\"\n4. **Page 3:** \"...$k_c$ describes the **vortical** ion flow.\"\n5. **Page 6:** \"The **vortical** force disappears when damping is balanced...\"\n6. **Page 7:** \"The particles also experience a **vortical** ion drag force which induces the rotation.\"\n7. **Page 13:** \"...$k_c$ describes the **vortical** ion drag force...\"\n\nThe word \"vortical\" is mentioned 7 times in total. The second to last (6th) mention is located on Page 7. \n\nReading the text immediately following this 6th mention on Page 7 and continuing to Page 8:\n\"...which induces the rotation. In the vertical direction, the particles are subject to a linearly varying electric field, and gravity. The electrostatic force is determined by the field strength multiplied by the particle charge. In the simulation... We model the ion wake as a cloud of positive charge attached a distance of $0.3\\lambda_D$ below each particle and moves with the particle as if the cloud is massless [28, 60, 81].\"\n\nThe first citations appearing after the second to last mention are 28, 60, and 81. Among these, the first odd number is 81.\n\nFINAL ANSWER: 81"
+    },
+    {
+        "question_id": "science_paper_8_q3",
+        "answer": "1. Simulating nonreciprocal Coulomb clusters",
+        "full_answer": "To locate the information, we first identify the page with the most cyan pictured. Page 8 contains multiple plots (a, b, d, and e) with large cyan-shaded regions indicating where \\( w_3 < 0 \\), which makes it the page with the most cyan. \n\nOn Page 8, the paragraph containing the text \"z = 0\" states: \"...where \\( q_0 \\) is the charge of the particle at position z = 0...\". This paragraph is a continuation of the section that begins on the previous page (Page 7).\n\nThe title of the section containing this paragraph is \"1. Simulating nonreciprocal Coulomb clusters\".\n\nFINAL ANSWER: 1. Simulating nonreciprocal Coulomb clusters"
+    },
+    {
+        "question_id": "science_paper_8_q4",
+        "answer": "3. A minimal model for nonreciprocal parametric pumping",
+        "full_answer": "To determine the correct section title, we must identify the page containing a 3-line equation and the two equations describing the oscillations.\n\n1. **Locate the 3-line equation:** On Page 10 of the document, Equation (14) explicitly spans three lines to describe the step-by-step approximation of $ B(t) $.\n2. **Locate the two equations describing oscillations:** On the same page (Page 10), Equation (8) consists of two lines describing the horizontal breathing mode ($ x_1 $) and the vertical center of mass mode ($ x_2 $) oscillations. \n3. **Identify the section title:** The paragraph containing Equation (8) begins with \"Consider two oscillators...\" and belongs to the section titled \"3. A minimal model for nonreciprocal parametric pumping\" (the heading of which appears at the end of the preceding Page 9 and governs the text on Page 10). \n\nFINAL ANSWER: 3. A minimal model for nonreciprocal parametric pumping"
+    },
+    {
+        "question_id": "science_poster_3_q1",
+        "answer": "17412, 297, 200",
+        "full_answer": "FINAL ANSWER: 17412, 297, 200"
+    },
+    {
+        "question_id": "science_poster_3_q2",
+        "answer": "Future Directions",
+        "full_answer": "FINAL ANSWER: Future Directions"
+    },
+    {
+        "question_id": "science_poster_3_q3",
+        "answer": "4",
+        "full_answer": "To determine the correct line, we first need to order the four lines from the two plots (PFS left, OS right) based on the height of their final point (from highest % to lowest %):\n1. **Line 1:** OS \"With\" (Blue line, right plot) - Ends at ~85%\n2. **Line 2:** PFS \"With\" (Blue line, left plot) - Ends at ~50%\n3. **Line 3:** OS \"Without\" (Red line, right plot) - Ends at ~25%\n4. **Line 4:** PFS \"Without\" (Red line, left plot) - Ends at 0%\n\nNext, observing the step drops (vertical segments) for each line from left to right:\n- **Line 4** (PFS \"Without\", left plot, red line) undergoes its first three drops relatively early, declining from 100% to approximately 75%. Its fourth step drops drastically from ~75% down to ~50%. Visually and quantitatively, this creates the tallest step (largest single vertical drop) among the four lines.\n\nFINAL ANSWER: 4"
+    },
+    {
+        "question_id": "comics_13_q3",
+        "answer": "Unknown",
+        "full_answer": "FINAL ANSWER: Unknown"
+    },
+    {
+        "question_id": "comics_13_q4",
+        "answer": "3",
+        "full_answer": "FINAL ANSWER: 3"
+    },
+    {
+        "question_id": "comics_13_q8",
+        "answer": "4",
+        "full_answer": "To determine the number of people wearing hats in the specified panel, we must first locate the correct panel on page 39:\n\n1. **Locate the target panel:** The panel where Linda Martin is kissing Dusty is the final panel on page 39 (bottom right, Panel 6).\n2. **Find the panel two panels prior:** Tracing back two panels in the reading order (from bottom right, to bottom middle, to bottom left), the target panel is Panel 4 (bottom left), where the police are arresting the crooks (\"HEY! WHAT'S ALL THE FIREWORKS IN HERE?\").\n3. **Count the people wearing hats in Panel 4:**\n   - The primary police officer in the foreground is wearing a police cap (1).\n   - The second police officer behind him is wearing a police cap (2).\n   - The crook being arrested (Hooker) in the brown suit is wearing a brown fedora (3).\n   - In the background through the open doorway, Linda Martin is visible wearing a red hat (4).\n   - The other visible individuals (the second crook and the man in the background next to Linda) are not wearing hats. \n\nFINAL ANSWER: 4"
+    },
+    {
+        "question_id": "comics_13_q9",
+        "answer": "8",
+        "full_answer": "FINAL ANSWER: 8"
+    },
+    {
+        "question_id": "comics_13_q10",
+        "answer": "0",
+        "full_answer": "Based on the visual evidence on the page where Tommy kicks Mac (page 19), Mac's cap is shown flying off his head in mid-air at the exact moment he is kicked. In all other panels on that page, he is not shown with a cap. Therefore, he does not appear wearing it on his head in any panel on that page.\n\nFINAL ANSWER: 0"
+    },
+    {
+        "question_id": "comics_13_q11",
+        "answer": "James",
+        "full_answer": "To determine which character appears in panel 34 of Story 2 alongside Tommy, we count the panels starting from the beginning of the second story:\n\n1. **Page 16** contains 1 splash panel (Panel 1).\n2. **Page 17** contains 6 panels (Panels 2–7).\n3. **Page 18** contains 7 panels (Panels 8–14). \n4. **Page 19** contains 6 panels (Panels 15–20).\n5. **Page 20** contains 7 panels, including the circular inset panel (Panels 21–27).\n6. **Page 21** continues the count:\n   - Panel 28 (Top left): Shadow whistling. \n   - Panel 29 (Top right): Tommy running to the gang.\n   - Panel 30 (Mid-upper left): The gang talking.\n   - Panel 31 (Mid-upper right): The woman telling her chauffeur to wait (\"Now, James, be sure to wait right here for me!\").\n   - Panel 32 (Mid-lower left): The gang laughing.\n   - Panel 33 (Mid-lower right): Tommy telling the gang about their \"foist job\".\n   - Panel 34 (Bottom left, first sub-panel): Tommy approaches the car and says, \"Hello, fancy-pants!\", speaking to the chauffeur. \n\nThroughout the bottom sequence of this page (which covers panels 34 through 37 based on the flow of the action and dialogue), Tommy interacts with the chauffeur who was explicitly named \"James\" in panel 31.\n\nFINAL ANSWER: James"
+    },
+    {
+        "question_id": "comics_13_q12",
+        "answer": "4",
+        "full_answer": "Based on the visual evidence provided on the page where Linda Martin decides to go to her brother:\n\n1.  In the panel immediately following her decision (\"Our scene changes to a gym...\"), Mask Martin is seen sparring.\n2.  In the next panel (\"Suddenly... two gorillas walk in..\"), Mask Martin is visible in the background as a silhouette in the boxing ring.\n3.  In the first panel of the bottom sequence (\"Listen, Mask...\"), the back of his head and headgear are visible.\n4.  In the third panel of the bottom sequence (\"Nothing doing!\"), he is shown from the front.\n\nFINAL ANSWER: 4"
+    },
+    {
+        "question_id": "science_poster_4_q1",
+        "answer": "iSPN",
+        "full_answer": "FINAL ANSWER: iSPN"
+    },
+    {
+        "question_id": "science_poster_4_q2",
+        "answer": "17.5 Hz",
+        "full_answer": "FINAL ANSWER: 17.5 Hz"
+    },
+    {
+        "question_id": "science_poster_4_q3",
+        "answer": "14%",
+        "full_answer": "To determine the connection percentage based on the specific conditions provided:\n\n1. **Identify the least represented cell type**: In Figure B (\"Cell type distribution in striatum\"), the cell type with the smallest percentage is **LTS** (0.8%).\n2. **Identify the cell with five primary dendrites**: In the \"Number of primary dendrites\" bar chart under the \"Control\" group, the orange bar represents the **iSPN** cell and shows exactly 5 primary dendrites (the blue dSPN bar is roughly 6).\n3. **Locate the connection**: In Figure C (\"Striatal microcircuit\"), look for the GABA connection (solid arrows) between the LTS cell and the iSPN cell.\n4. **Identify the connection percentage at 100 micrometers distance**: The legend indicating \"Distance between somata\" defines 100 micrometers with a blue square. For the GABA connection arrow from LTS to iSPN, the black text says 20% (which corresponds to 50 μm, indicated by the black square) and the blue text says 14%, which corresponds to 100 micrometers. \n\nFINAL ANSWER: 14%"
+    },
+    {
+        "question_id": "science_poster_4_q4",
+        "answer": "5%",
+        "full_answer": "To determine the answer, we will follow these steps:\n\n1. **Locate Figure B**: Specifically, look at the right plot inside Figure B, which is the small embedded pie chart titled \"IN 5%\".\n2. **Identify the Elements**: The small pie chart wedges, reading around the chart, include 'Other' (grey, right), 'LTS 0.8%' (purple, bottom), 'ChIN 1.1%' (orange, left), and 'FS 1.3%' (dark blue, top).\n3. **Count the Elements**: The question asks to count clockwise starting from 'Others' as the first element:\n   - 1st element: Other (grey)\n   - 2nd element: LTS (purple)\n   - 3rd element: ChIN (orange)\n   *(Note: Counting counter-clockwise also lands on ChIN as the 3rd element, locking this in as the target).*\n4. **Locate the Target in Plot C**: Find the same element, \"ChIN\" (orange circle), in Plot C (Striatal microcircuit).\n5. **Identify Connections**: Identify the \"nicotinic connection outgoing from\" ChIN. According to the Plot C legend, nicotinic connections are designated by solid grey arrows. \n6. **Extract the Percentage**: Looking at the ChIN node in Plot C, the only outgoing grey nicotinic arrow is a recurrent structural loop pointing back to itself. The specific percentage labeling this distinct grey connection is **5%**. \n\nFINAL ANSWER: 5%"
+    },
+    {
+        "question_id": "science_paper_5_q1",
+        "answer": "unstable",
+        "full_answer": "FINAL ANSWER: unstable"
+    },
+    {
+        "question_id": "science_paper_5_q2",
+        "answer": "U (P) sibogae (Adam, 1954)",
+        "full_answer": "To determine the correct paragraph, we first locate the page containing paragraphs with the numbers 60, 33, 50, 10, and 15. This is Page 3, which mentions \"greater than 60%\", \"33% to 50%\", and \"10-15\". \n\nFollowing the instruction to read strictly from top to bottom (ignoring the standard two-column reading order and focusing only on the vertical placement on the page), we scan the document starting from the top. \n\nThe paragraph titled \"U (P) sibogae (Adam, 1954)\" is located at the top of the right column, making it physically higher on the page than \"Uroteuthis (Photololigo) duvaucelii (Orbigny, 1835)\" located near the bottom of the left column. The text for *U (P) sibogae* states \"...less than 60 per cent...\", making it the first instance of the number 60 when reading horizontally from top to bottom.\n\nFINAL ANSWER: U (P) sibogae (Adam, 1954)"
+    },
+    {
+        "question_id": "science_poster_7_q1",
+        "answer": "Uncontrolled proliferation",
+        "full_answer": "To find the final state in Figure 2E:\n1. Locate Figure 2E (bottom left of the poster) and find the bottommost element, which is labeled **DNA damage**.\n2. Following the middle solid (non-dashed) arrow from \"DNA damage\" leads to the next step: **p53**.\n3. From \"p53\", there are several diverging paths (up, right, and down-right). Consistently choosing the path that moves straight to the right progresses through the intermediate cascade boxes (such as p21). \n4. Continuing horizontally along this right-most trajectory through the three subsequent states terminates at the final hallmark state on the right edge of the diagram.\n\nFINAL ANSWER: Uncontrolled proliferation"
+    },
+    {
+        "question_id": "science_poster_7_q2",
+        "answer": "2",
+        "full_answer": "FINAL ANSWER: 2"
+    },
+    {
+        "question_id": "science_poster_7_q3",
+        "answer": "Unknown",
+        "full_answer": "FINAL ANSWER: Unknown"
+    },
+    {
+        "question_id": "science_poster_7_q5",
+        "answer": "CHST2",
+        "full_answer": "To find the target element, we trace the instructions step-by-step using Figure 3 (the wheel diagram):\n\n1. **Locate the starting point**: The word \"GSEA\" is written vertically in Figure 2, which is positioned directly to the left of the wheel diagram (Figure 3). The segment of the wheel closest to this word is the **EMT** segment (at the 9 o'clock position).\n2. **Identify the middle element**: The EMT segment has 7 elements in its outer layer. From top to bottom (clockwise), they are: `CACNA2D1`, `VCAN`, `DKK1`, `SERPINH1`, `LGALS1`, `EFEMP2`, `COL1A1`. The middle element is **`SERPINH1`**.\n3. **Move 15 elements clockwise, skipping bright red elements**:\n   Clockwise from `SERPINH1` means moving upwards towards the top of the wheel. We count 15 elements while skipping any that are bright red (L2FC ~ 1):\n\n   - Start: `SERPINH1`\n   - 1: `DKK1`\n   - 2: `VCAN`\n   - 3: `CACNA2D1`\n   - (Skip `KRAS` - bright red)\n   - (Skip `FGF2` - bright red)\n   - 4: `ITGB8` \n   - 5: `H2AX`\n   - (Skip `LAD1` - bright red)\n   - 6: `HOMER2`\n   - 7: `EPHB3`\n   - 8: `TNNT1`\n   - (Skip `MRAS` - bright red)\n   - 9: `KCNH1`\n   - 10: `APP`\n   - 11: `MSC`\n   - (Skip `CCND1` - bright red)\n   - 12: `TRAF1`\n   - (Skip `BTG3` - bright red)\n   - (Skip `TNC` - bright red)\n   - 13: `IFNAR1`\n   - 14: `IL6`\n   - 15: `CHST2`\n\nFINAL ANSWER: CHST2"
+    },
+    {
+        "question_id": "science_paper_7_q1",
+        "answer": "Robotic",
+        "full_answer": "FINAL ANSWER: Robotic"
+    },
+    {
+        "question_id": "science_paper_7_q2",
+        "answer": "< 15",
+        "full_answer": "FINAL ANSWER: < 15"
+    },
+    {
+        "question_id": "science_paper_7_q3",
+        "answer": "15",
+        "full_answer": "FINAL ANSWER: 15"
+    },
+    {
+        "question_id": "science_paper_7_q4",
+        "answer": "Hips",
+        "full_answer": "FINAL ANSWER: Hips"
+    },
+    {
+        "question_id": "business_report_10_q1",
+        "answer": "18",
+        "full_answer": "To determine the number of people appearing smiling from the page titled \"foods you crave\" to the page titled \"like a smile - or two\", we can count the individuals in the images across these pages:\n\n1. **Page titled \"foods you crave\" (Printed pages 12/13):**\n- A man at an office desk holding a burger and smiling. (1)\n- A drive-thru employee handing food to a customer; both are smiling. (2)\n- A sequence of five small images showing the same young girl smiling (counted as 1). \n*Total on this page = 4*\n\n2. **Page titled \"Working magic for customers\" (Printed pages 14/15):**\n- A female restaurant manager in the foreground smiling brightly. (1)\n*Total on this page = 1*\n\n3. **Page titled \"sterling service\" (Printed pages 16/17):**\n- A female employee in a blue uniform holding a tray and smiling. (1)\n- An employee cleaning the floor with a mop and smiling. (1)\n- A female employee in a red shirt at the drive-thru window smiling. (1)\n- A panel of four different employees wearing headsets, all smiling. (4)\n*Total on this page = 7*\n\n4. **Page titled \"community care\" (Printed pages 18/19):**\n- Two young girls holding a Happy Meal box, both smiling. (2)\n*Total on this page = 2*\n\n5. **Page titled \"like a smile – or two\" (Printed pages 20/21):**\n- A woman and a young girl looking at a Happy Meal box, both smiling. (2)\n- A man and a woman sitting at a table together, both smiling. (2)\n*Total on this page = 4*\n\nSumming these up: 4 + 1 + 7 + 2 + 4 = 18.\n\nFINAL ANSWER: 18"
+    },
+    {
+        "question_id": "business_report_10_q2",
+        "answer": "Unknown",
+        "full_answer": "FINAL ANSWER: Unknown"
+    },
+    {
+        "question_id": "business_report_10_q3",
+        "answer": "Unknown",
+        "full_answer": "FINAL ANSWER: Unknown"
+    },
+    {
+        "question_id": "business_report_10_q4",
+        "answer": "Unknown",
+        "full_answer": "FINAL ANSWER: Unknown"
+    },
+    {
+        "question_id": "business_report_10_q5",
+        "answer": "Unknown",
+        "full_answer": "FINAL ANSWER: Unknown"
+    },
+    {
+        "question_id": "business_report_10_q6",
+        "answer": "5",
+        "full_answer": "To determine the number of pages without a drawing between the specified actions, we must first locate the pages corresponding to these events by examining the bottom right corners of the right-hand pages (which act as a flipbook):\n\n1. **Taking the drink for the first time**: This is shown on printed **Page 11** (the right-hand page of the \"10 Smile / Smile 11\" spread), where the person is reaching for and first holding the cup from the table.\n2. **Returning the drink to the table**: This action is shown on printed **Page 21** (the right-hand page of the \"20 Smile / 21\" spread), where the person places the drink back down.\n\nThe flipbook drawings only appear on the right side of each two-page spread (the odd-numbered pages). No drawings are featured on the left side of the spreads (the even-numbered pages). \n\nThe pages between Page 11 and Page 21 are Pages 12, 13, 14, 15, 16, 17, 18, 19, and 20. \nAmong these, the even-numbered pages do not have a flipbook drawing on the bottom right corner. These pages are 12, 14, 16, 18, and 20. \n\nCounting them up, there are exactly 5 pages without a drawing.\n\nFINAL ANSWER: 5"
+    },
+    {
+        "question_id": "slide_5_q1",
+        "answer": "Repair",
+        "full_answer": "FINAL ANSWER: Repair"
+    },
+    {
+        "question_id": "slide_5_q2",
+        "answer": "Leader",
+        "full_answer": "FINAL ANSWER: Leader"
+    },
+    {
+        "question_id": "slide_5_q4",
+        "answer": "3",
+        "full_answer": "FINAL ANSWER: 3"
+    },
+    {
+        "question_id": "slide_5_q5",
+        "answer": "7",
+        "full_answer": "FINAL ANSWER: 7"
+    },
+    {
+        "question_id": "maps_3_q1",
+        "answer": "Mojave",
+        "full_answer": "FINAL ANSWER: Mojave"
+    },
+    {
+        "question_id": "maps_3_q2",
+        "answer": "5",
+        "full_answer": "Based on the provided map and tracing the route via U.S. Interstate Highways (U.S. 99 and U.S. 466) from Earlimart to Mojave, here is the step-by-step identification of the civilian airports (represented by red airplane symbols) passed along the way, including the starting and ending points:\n\n1. **Earlimart**: One civilian airport located to the right.\n2. **Delano**: One civilian airport located to the southeast.\n3. **Bakersfield**: One civilian airport located to the northwest.\n4. **Tehachapi**: One civilian airport located to the south.\n5. **Mojave**: One civilian airport located to the west.\n\nFINAL ANSWER: 5"
+    },
+    {
+        "question_id": "engineering_drawing_10_q1",
+        "answer": "2011558",
+        "full_answer": "To find the Kollsman part number for piece 88, we refer to the \"LIST OF PARTS AND MATERIALS\" table located on Page 2. \n\nLocating item number 88 in the far-left column (ITEM NO), the corresponding information in the \"KOLLSMAN PART NO\" column is:\n\nFINAL ANSWER: 2011558"
+    },
+    {
+        "question_id": "engineering_drawing_10_q2",
+        "answer": "33",
+        "full_answer": "FINAL ANSWER: 33"
+    },
+    {
+        "question_id": "engineering_drawing_10_q3",
+        "answer": "R",
+        "full_answer": "FINAL ANSWER: R"
+    },
+    {
+        "question_id": "slide_4_q1",
+        "answer": "1",
+        "full_answer": "FINAL ANSWER: 1"
+    },
+    {
+        "question_id": "slide_4_q2",
+        "answer": "4",
+        "full_answer": "FINAL ANSWER: 4"
+    },
+    {
+        "question_id": "slide_4_q3",
+        "answer": "8",
+        "full_answer": "To determine how many times an orange vector changes positions across the document, we must look for slides that contain two graphs displaying vectors with the same name but in different positions.\n\n1. **Page 25:** Includes two side-by-side graphs. The graphs contain the orange vectors **$z_2, z_3, z_4,$ and $z_5$**. Between the left graph and the right graph, all 4 of these orange vectors change their angle/position. This counts as 4 instances.\n2. **Page 37:** Reuses the exact same two side-by-side graphs showing the orange vectors **$z_2, z_3, z_4,$ and $z_5$** changing positions. This adds another 4 instances.\n\nNo other slides in the provided document feature this specific condition. \n\n4 + 4 = 8 times.\n\nFINAL ANSWER: 8"
+    },
+    {
+        "question_id": "slide_4_q4",
+        "answer": "64",
+        "full_answer": "FINAL ANSWER: 64"
+    },
+    {
+        "question_id": "slide_4_q5",
+        "answer": "7",
+        "full_answer": "FINAL ANSWER: 7"
+    },
+    {
+        "question_id": "slide_4_q6",
+        "answer": "4",
+        "full_answer": "FINAL ANSWER: 4"
+    },
+    {
+        "question_id": "slide_7_q1",
+        "answer": "5",
+        "full_answer": "FINAL ANSWER: 5"
+    },
+    {
+        "question_id": "slide_7_q3",
+        "answer": "Could not convert to a number.",
+        "full_answer": "FINAL ANSWER: Could not convert to a number."
+    },
+    {
+        "question_id": "slide_7_q4",
+        "answer": "Test code",
+        "full_answer": "FINAL ANSWER: Test code"
+    },
+    {
+        "question_id": "engineering_drawing_8_q1",
+        "answer": "00100100",
+        "full_answer": "To determine the values of outputs E and G based on inputs D, F, and H, we trace the logic diagram on Page 1 (around coordinates F-1/G-1):\n\n1. **Output E:**\n   - Input **D** connects to pin 11 of the top NOR gate (1B16AC).\n   - Input **H** connects to pin 12 of the same NOR gate.\n   - The output of this gate is `NOR(D, H)`, which goes to pin 3 of the next NOR gate (1B15AC).\n   - Input **F** connects to pin 14 of the same 1B15AC gate.\n   - Thus, the logic for E is: `E = NOR(NOR(D, H), F)`.\n\n2. **Output G:**\n   - Input **H** connects to pin 6 of an intermediate NOR gate (1B15AC).\n   - Input **F** connects to pin 17 of this intermediate gate.\n   - The output of this gate is `NOR(H, F)`, which goes to pin 7 of the NOR gate (1B15AC) below it.\n   - Input **D** has a line that traces down to pin 8 of this bottom 1B15AC gate.\n   - Thus, the logic for G is: `G = NOR(NOR(H, F), D)`.\n\nGiven **H = 0**, the logic simplifies to:\n- `E = NOR(NOR(D, 0), F) = NOR(NOT(D), F)`\n- `G = NOR(NOR(0, F), D) = NOR(NOT(F), D)`\n\nNow we evaluate E and G for each given case:\n\n* **Case 1: D = 0, F = 0**\n  - E = NOR(NOT(0), 0) = NOR(1, 0) = **0**\n  - G = NOR(NOT(0), 0) = NOR(1, 0) = **0**\n\n* **Case 2: D = 1, F = 0**\n  - E = NOR(NOT(1), 0) = NOR(0, 0) = **1**\n  - G = NOR(NOT(0), 1) = NOR(1, 1) = **0**\n\n* **Case 3: D = 0, F = 1**\n  - E = NOR(NOT(0), 1) = NOR(1, 1) = **0**\n  - G = NOR(NOT(1), 0) = NOR(0, 0) = **1**\n\n* **Case 4: D = 1, F = 1**\n  - E = NOR(NOT(1), 1) = NOR(0, 1) = **0**\n  - G = NOR(NOT(1), 1) = NOR(0, 1) = **0**\n\nConcatenating the paired (E, G) results for Cases 1 through 4 yields the final binary sequence.\n\nFINAL ANSWER: 00100100"
+    },
+    {
+        "question_id": "engineering_drawing_11_q1",
+        "answer": "28, 40",
+        "full_answer": "To determine which piece numbers before the Board Terminal (Item 44) do not have a Kollsman part number, we can examine the numerical sequence of the \"ITEM NO\" column in the List of Parts and Materials (Page 4).\n\n1. Locate the entry for the \"BOARD, TERMINAL\" assembly, which corresponds to Item No. **44**.\n2. Tracing the item numbers sequentially downwards (which ascend numerically before 44), we check for any missing item numbers or those lacking an assignment in the \"GOVT/NASA OR KOLLSMAN PART NO\" column.\n3. The sequence from 1 to 44 runs smoothly, except for two designated item numbers which are completely omitted from the list and therefore do not have a Kollsman part number or entry:\n   - The numbering jumps directly from 27 to 29, skipping **28**.\n   - The numbering jumps directly from 39 to 41, skipping **40**.\n\nFINAL ANSWER: 28, 40"
+    },
+    {
+        "question_id": "engineering_drawing_11_q2",
+        "answer": "3",
+        "full_answer": "To find the number of times the \"Washer Spring Curved\" appears on the same sheet as \"Detail E\", we must locate both the item number for the part and occurrences of that item number on the relevant sheet.\n\n1. According to the List of Parts and Materials on Sheet 4, the \"WASHER, SPRING, CURVED\" is identified as item number **32**.\n2. \"DETAIL E\" is located on Sheet 1.\n3. Scanning Sheet 1 for the item number **32**, it appears in three callout boxes:\n   - In a callout box near the top left (along with 21, 18-REF, and 35-REF) as **32 - REF**.\n   - In a second callout box just below it (along with 20, 18-REF, and 35-REF) as **32 - REF**.\n   - In a callout box pointing directly to the parts near \"DETAIL E\" (along with 18 and 35) as **32**.\n\nFINAL ANSWER: 3"
+    },
+    {
+        "question_id": "engineering_drawing_11_q3",
+        "answer": "6",
+        "full_answer": "To determine how many pieces listed with a star (asterisk) in the \"List of Parts and Materials\" (Sheet 4) appear as callouts on Sheet 2, we can cross-reference the item numbers on Sheet 2 with the starred items on Sheet 4.\n\n1. **Identify callouts on Sheet 2:**\nThe item numbers called out on Sheet 2 are: 1, 37, 41, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 60, and 61.\n\n2. **Check which of these items are listed with a star (* PURCHASE ITEM) on Sheet 4:**\n- Item 37 (* 1011625-15)\n- Item 41 (* 1011625-30)\n- Item 45 (* 2012615)\n- Item 49 (* 1012154)\n- Item 55 (* 1011790-2)\n- Item 61 (* 1010450-058)\n\nCounting these up, there are exactly 6 starred items shown on Sheet 2.\n\nFINAL ANSWER: 6"
+    },
+    {
+        "question_id": "engineering_drawing_12_q3",
+        "answer": "1015864-167",
+        "full_answer": "To find the second to last insulation-sleeving on the list, we look at the \"List of Materials\" on Page 3. \n\nScanning the list for items described as \"INSULATION SLEEVING\" or \"INSULATION-SLEEVING\":\n- Item 21: 1015864-168\n- Item 22: 1010490-198\n- Item 23: 1015864-108\n- Item 24: 1015864-135\n- Item 56: 1010490-148\n- Item 61: 1010490-196\n- Item 63: 1015864-107\n- Item 64: 1015864-109\n- Item 70: 1010490-200\n- Item 75: 1015864-167 \n- Item 77: 1015864-172\n\nThe last insulation-sleeving on the list is Item 77. The second to last insulation-sleeving is Item 75, which corresponds to the part ID 1015864-167.\n\nFINAL ANSWER: 1015864-167"
+    },
+    {
+        "question_id": "engineering_drawing_12_q4",
+        "answer": "MS3127E-18-32SX",
+        "full_answer": "Based on the \"LIST OF MATERIALS\" table on Page 3, here is the sequence of items described as a Connector Receptacle:\n\n1. Item 26: Part No. MS3127E-18-32S (Description: CONNECTOR RECEPTACLE ELEC.)\n2. Item 27: Part No. MS3127E-18-32SX (Description: CONNECTOR RECEPTACLE ELEC.)\n3. Item 28: Part No. MS3127E-18-32SY (Description: CONNECTOR RECEPTACLE ELEC.)\n\nThe second one listed is MS3127E-18-32SX.\n\nFINAL ANSWER: MS3127E-18-32SX"
+    },
+    {
+        "question_id": "engineering_drawing_12_q5",
+        "answer": "1, 2",
+        "full_answer": "To find the difference between the first and second part numbers for the \"CONNECTOR RECEPTACLE.\", we look at the List of Materials on Page 3 (top right image). \n- The first \"CONNECTOR RECEPTACLE.\" is Item 41, with Part No. `1016113- 1`.\n- The second \"CONNECTOR RECEPTACLE.\" is Item 42, with Part No. `1016113- 2`.\n\nThe only difference between the two part number strings is the final digit.\n\nFINAL ANSWER: 1, 2"
+    },
+    {
+        "question_id": "business_report_4_q2",
+        "answer": ">60",
+        "full_answer": "FINAL ANSWER: >60"
+    },
+    {
+        "question_id": "business_report_4_q3",
+        "answer": "Unknown",
+        "full_answer": "FINAL ANSWER: Unknown"
+    },
+    {
+        "question_id": "business_report_4_q4",
+        "answer": "1.6 bn EUR US",
+        "full_answer": "FINAL ANSWER: 1.6 bn EUR US"
+    },
+    {
+        "question_id": "business_report_4_q5",
+        "answer": "Risk evaluation",
+        "full_answer": "FINAL ANSWER: Risk evaluation"
+    },
+    {
+        "question_id": "business_report_4_q6",
+        "answer": "People",
+        "full_answer": "To find the smallest segment that is fully overlapped on the X-axis by another segment within the Gantt-style chart, we must look at the \"Risk appetite\" chart on Page 112. \n\nThe chart outlines the risk types and their corresponding limits across five levels on the X-axis: *Averse*, *Prudent*, *Moderate*, *High*, and *Extensive*. \n\n1. **Strategy and product**: Spans *High* to *Extensive*.\n2. **Partners**: Spans *High* to midway through *Extensive* (Fully overlapped by *Strategy and product*).\n3. **People**: Spans *Moderate* only (Fully overlapped by *Operations*).\n4. **Operations**: Spans from *Prudent* all the way through *High*.\n5. **Finance and reporting**: Spans *Prudent* and halfway through *Moderate* (Fully overlapped by *Operations*).\n6. **Legal and compliance**: Spans *Averse* only (Not overlapped by any segment).\n\nWhen comparing the segments that are fully overlapped by others (*Partners*, *Finance and reporting*, and *People*), the **People** segment is the smallest in width as it spans exactly one level (*Moderate*).\n\nFINAL ANSWER: People"
+    },
+    {
+        "question_id": "engineering_drawing_9_q1",
+        "answer": "1014065-3",
+        "full_answer": "FINAL ANSWER: 1014065-3"
+    },
+    {
+        "question_id": "engineering_drawing_9_q2",
+        "answer": "126",
+        "full_answer": "To find the number of flat components specified in the leftmost figure within the center section of the specified page, we follow these steps:\n\n1. **Identify the correct page:** We are looking for the page that does not have a part marked \"HF\" in the module designations of the center view. Looking at both pages, Page 1 clearly shows multiple rectangles marked \"HF\". Page 2 does not have any parts marked \"HF\" and instead contains marks like DA, RP, FD, etc. Therefore, Page 2 is the correct page.\n2. **Locate the diagram:** Within the center section, the leftmost figure is the side profile view of the plate assembly located near coordinate grid line F/E-8.\n3. **Analyze the callouts:** The target figure has multiple balloons indicating quantities and part numbers (Quantity - Find No.):\n   - The top balloon specifies: **118 - 10**, **118 - 11**, and **118 - 12**.\n   - The bottom-left balloon specifies: **8 - 14** and **AR - 15**.\n4. **Determine which parts are \"flat\":** We refer to the Parts List (List of Materials) at the bottom right corner of Page 2 to see the exact description of these Find Numbers:\n   - **Find No. 10:** SCREW, PAN HD (Not flat)\n   - **Find No. 11:** WASHER, FLAT (Flat component) \\- Quantity specified in the callout: **118**\n   - **Find No. 12:** WASHER, LOCK (Not flat)\n   - **Find No. 14:** SCREW, FLAT HD (Flat component) \\- Quantity specified in the callout: **8** \n   - **Find No. 15:** SLEEVING, INSULATION (Not flat)\n5. **Calculate the total:** Summing the quantities of the components explicitly named \"FLAT\": \n   118 (Flat Washers) + 8 (Flat Head Screws) = 126.\n\nFINAL ANSWER: 126"
+    },
+    {
+        "question_id": "engineering_drawing_9_q3",
+        "answer": "10",
+        "full_answer": "FINAL ANSWER: 10"
+    },
+    {
+        "question_id": "slide_3_q2",
+        "answer": "our research",
+        "full_answer": "FINAL ANSWER: our research"
+    },
+    {
+        "question_id": "engineering_drawing_6_q1",
+        "answer": "3",
+        "full_answer": "To determine the answer, we follows these steps:\n1. Locate coordinates 6E on the grid mapping of the document.\n2. Inside the figure at these coordinates, locate the \"J5\" marker.\n3. Observe the callout pointing to the component (screws/washers) near J5. The callout lists three part numbers inside a bubble: 8, 13, and 21.\n4. Identify the second part ID listed, which is 13.\n5. Extract the final digit of the ID number 13.\n\nFINAL ANSWER: 3"
+    },
+    {
+        "question_id": "engineering_drawing_6_q2",
+        "answer": "3, 6, 6",
+        "full_answer": "To find the sequence of parts, we scan the drawing for callouts that appear exactly three times in identical groupings. \n\n1. Observation of the drawing reveals the sequence of parts **8, 13, 21** grouped together in three distinct locations:\n   - Top View (Zone G-5)\n   - Front View (Zone E-5)\n   - Side View (Zone D-3 and D-4)\n\n2. Reading the callout bubbles from left to right provides the sequence: **8**, **13**, and **21**.\n\n3. We look up these item numbers in the Parts List (bottom right) under the \"PART OR IDENTIFYING NO.\" column to find their respective identification numbers:\n   - Item 8: **1006783-23** (Final digit: 3)\n   - Item 13: **AN960C6** (Final digit: 6)\n   - Item 21: **MS21045C06** (Final digit: 6)\n\nFINAL ANSWER: 3, 6, 6"
+    },
+    {
+        "question_id": "engineering_drawing_6_q3",
+        "answer": "85",
+        "full_answer": "FINAL ANSWER: 85"
+    },
+    {
+        "question_id": "slide_6_q1",
+        "answer": "5",
+        "full_answer": "FINAL ANSWER: 5"
+    },
+    {
+        "question_id": "slide_6_q2",
+        "answer": "n-phonons",
+        "full_answer": "FINAL ANSWER: n-phonons"
+    },
+    {
+        "question_id": "slide_6_q3",
+        "answer": "neutron wavefunction",
+        "full_answer": "FINAL ANSWER: neutron wavefunction"
+    },
+    {
+        "question_id": "slide_6_q4",
+        "answer": "L**2",
+        "full_answer": "FINAL ANSWER: L**2"
+    },
+    {
+        "question_id": "engineering_drawing_1_q3",
+        "answer": "2",
+        "full_answer": "FINAL ANSWER: 2"
+    },
+    {
+        "question_id": "engineering_drawing_1_q5",
+        "answer": "2014670-6",
+        "full_answer": "To determine the part number for the item used to cover the plug located at 11 vertical and 29 horizontal full squares from the origin:\n\n1. Locate the origin at the bottom-left corner of the grid on Page 9.\n2. Count 29 full squares horizontally to the right and 11 full squares vertically upward.\n3. At these coordinates, we find the callout for connector **12 / 56P15**.\n4. Pointing directly to the back (the cover/adapter) of this plug is balloon **34**, which references Note 13.\n5. Referencing the List of Materials on Page 3, Item 34 is described as \"ADAPTER, CONNECTOR\".\n6. The part number associated with Item 34 is **2014670-6**.\n\nFINAL ANSWER: 2014670-6"
+    },
+    {
+        "question_id": "engineering_drawing_1_q6",
+        "answer": "Blue",
+        "full_answer": "To determine the color of the cable for the fourth listed connection between the two specified plugs, we need to identify the connectors and then find the corresponding wire in the wiring list.\n\n1. **Identify the Plugs:**\n   - On the diagram (Page 9), the plug seen in `VIEW B-B` is labeled as item `12 (56 P15)`.\n   - Based on the List of Materials (Page 3), item 10 is `CONNECTOR, PLUG, ELECTRICAL (P12)` which has an associated item 13 `CONTACT, SOCKET SUPPLIED WITH CONNECTOR 1010929` (the part number for P12). This represents the \"plug covered with its own socket\".\n\n2. **Find the Connections Between P12 and P15:**\n   Scanning the wiring harness charts (starting from Page 3) for wires connecting `P12` to `P15`:\n   - 1st: `C 1L` (P12-63 to P15-3)\n   - 2nd: `C 1R` (P12-39 to P15-1)\n   - 3rd: `C 1W` (P12-64 to P15-2)\n   - 4th: `C 2L` (P12-34 to P15-14)\n\n3. **Determine the Color Code:**\n   According to General Notes #5 (Page 2), the suffix letters denote the color of the conductor:\n   - `L` = BLUE\n   - `R` = RED\n   - `W` = WHITE\n\nThe fourth listed connection is `C 2L`, which uses the suffix `L`. \n\nFINAL ANSWER: Blue"
+    },
+    {
+        "question_id": "engineering_drawing_1_q7",
+        "answer": "28",
+        "full_answer": "To find the number of yellow cables between the specified plugs, we first identify them from the provided document:\n\n1. **Plug covered by a part with quantity 30**: According to the List of Materials on Page 3, Item No. 19 has a quantity of 30 and is described as \"PLUG, PROTECTIVE SEALING\". Note 11 on Page 2 specifies: \"CONNECTOR 56P15 AND 16 USE ITEM NUMBERS 19 AND 14\". Thus, the plugs in question are **P15** and **P16**.\n2. **Plug with part number ended in 011**: According to the List of Materials on Page 3, Item No. 17 has the part number \"2014743-011\", which corresponds to the connector described as \"CONNECTOR, PLUG, ELECTRICAL (**P19**)\".\n\nNext, we identify the yellow cables (designated with a 'Y' suffix according to General Note 5 on Page 2) routing between P15 or P16, and P19 by reviewing the wiring harness charts:\n\n**Page 6:**\n- 34Y: P15-40 to P19-H20\n- 35Y: P15-41 to P19-K21\n- 36Y: P15-51 to P19-K23\n- 37Y: P16-23 to P19-H18\n- 38Y: P16-22 to P19-H19\n- 39Y: P15-9 to P19-G9\n- 40Y: P15-11 to P19-H9\n- 41Y: P16-8 to P19-G2\n- 42Y: P16-9 to P19-G1\n- 43Y: P16-15 to P19-K6\n(10 cables)\n\n**Page 7:**\n- 45Y: P16-18 to P19-H7\n- 46Y: P16-11 to P19-K16\n- 47Y: P16-4 to P19-G12\n- 48Y: P16-5 to P19-H12\n- 49Y: P15-37 to P19-G16\n- 54Y: P16-28 to P19-K10\n- 55Y: P16-34 to P19-A20\n- 56Y: P16-36 to P19-A19\n- 57Y: P16-38 to P19-B22\n- 59Y: P16-42 to P19-B18\n- 60Y: P16-44 to P19-A17\n(11 cables)\n\n**Page 8:**\n- 61Y: P16-46 to P19-D21\n- 62Y: P16-48 to P19-D19\n- 63Y: P16-52 to P19-B16\n- 64Y: P16-54 to P19-B15\n- 65Y: P16-56 to P19-C14\n- 66Y: P16-58 to P19-B13\n- 74Y: P15-20 to P19-F24\n(7 cables)\n\nAdding them together (10 + 11 + 7), there are 28 yellow cables in total between these specific plugs.\n\nFINAL ANSWER: 28"
+    },
+    {
+        "question_id": "science_paper_4_q1",
+        "answer": "0.319",
+        "full_answer": "FINAL ANSWER: 0.319"
+    },
+    {
+        "question_id": "science_paper_4_q2",
+        "answer": "Zane",
+        "full_answer": "FINAL ANSWER: Zane"
+    },
+    {
+        "question_id": "science_paper_4_q3",
+        "answer": "Unknown",
+        "full_answer": "FINAL ANSWER: Unknown"
+    },
+    {
+        "question_id": "science_paper_4_q4",
+        "answer": "9663",
+        "full_answer": "To determine the number of instances of the specified category, we can follow these steps based on the provided document:\n\n1. **Identify the Confusion with Surface Roughness**: According to the normalized confusion matrix for fine-grained annotation localization (Fig. 4, right), when the true label is *Surface Roughness*, it is incorrectly predicted as:\n   - *Background* (0.24)\n   - *Measures* (0.15)\n   - *GD&Ts* (0.07)\n   \n   If we count all classes in the matrix, *Background* (0.24) is the most confused class, making *Measures* (0.15) the second most confused class. Alternatively, if we only consider the three annotated dataset \"categories\" explicitly defined in Section 3.2 (excluding background), *Measures* is the most confused and *GD&Ts* is the second most confused category. \n\n2. **Retrieve Instance Counts**: Section 3.2 (Annotation Localization Dataset) states: \"We annotated three categories within the view regions... In total, 9,663 Measures, 3,215 GD&Ts, and 152 Roughness instances were annotated.\" \n\nDepending on whether background is interpreted as a distinct category, the second most confused category is either *Measures* (9,663 instances) or *GD&Ts* (3,215 instances). However, strictly referencing the \"annotated categories\", *GD&T* is the second most confused official category, while overall, *Measures* is the second most confused outcome in the matrix. \n\nFINAL ANSWER: 9663"
+    },
+    {
+        "question_id": "comics_10_q2",
+        "answer": "4",
+        "full_answer": "FINAL ANSWER: 4"
+    },
+    {
+        "question_id": "comics_10_q3",
+        "answer": "3",
+        "full_answer": "FINAL ANSWER: 3"
+    },
+    {
+        "question_id": "comics_10_q6",
+        "answer": "david, tank, wham, 5",
+        "full_answer": "FINAL ANSWER: david, tank, wham, 5"
+    },
+    {
+        "question_id": "science_paper_6_q1",
+        "answer": "5.24",
+        "full_answer": "FINAL ANSWER: 5.24"
+    },
+    {
+        "question_id": "science_paper_9_q1",
+        "answer": "44.4%, 46.5%",
+        "full_answer": "FINAL ANSWER: 44.4%, 46.5%"
+    },
+    {
+        "question_id": "science_paper_9_q2",
+        "answer": "Unknown",
+        "full_answer": "FINAL ANSWER: Unknown"
+    },
+    {
+        "question_id": "science_paper_9_q3",
+        "answer": "34282240",
+        "full_answer": "FINAL ANSWER: 34282240"
+    },
+    {
+        "question_id": "science_paper_9_q4",
+        "answer": "Etzioni",
+        "full_answer": "FINAL ANSWER: Etzioni"
+    },
+    {
+        "question_id": "science_paper_9_q5",
+        "answer": "61.8",
+        "full_answer": "Based on the provided document, the dataset published at the Computational Linguistics conference in 2019 is Hellaswag (HS) (Zellers et al., 2019). \n\nLooking at Table 3 for the SFT-trained models at 1M Max SGD steps, the accuracy on the HS dataset is:\n- T2L (SFT) L: 66.5\n- T2L (SFT) S: 65.3\n- T2L (SFT) M: 65.1\n\nThe model that achieves the second-best accuracy on this dataset is **S**. \n\nAccording to Table 6, which compares the benchmark performance of Reconstruction vs. SFT training schemes, the average benchmark performance for the Reconstruction (Recon) of model **S** is 61.8.\n\nFINAL ANSWER: 61.8"
+    },
+    {
+        "question_id": "business_report_14_q1",
+        "answer": "76",
+        "full_answer": "FINAL ANSWER: 76"
+    },
+    {
+        "question_id": "business_report_14_q2",
+        "answer": "2015-04-09",
+        "full_answer": "FINAL ANSWER: 2015-04-09"
+    },
+    {
+        "question_id": "business_report_14_q3",
+        "answer": "2.125%",
+        "full_answer": "FINAL ANSWER: 2.125%"
+    },
+    {
+        "question_id": "business_report_14_q4",
+        "answer": "63",
+        "full_answer": "FINAL ANSWER: 63"
+    },
+    {
+        "question_id": "business_report_14_q5",
+        "answer": "Cost Transformation Program",
+        "full_answer": "FINAL ANSWER: Cost Transformation Program"
+    },
+    {
+        "question_id": "slide_8_q1",
+        "answer": "Red",
+        "full_answer": "FINAL ANSWER: Red"
+    },
+    {
+        "question_id": "slide_8_q2",
+        "answer": "uuEB",
+        "full_answer": "FINAL ANSWER: uuEB"
+    },
+    {
+        "question_id": "business_report_11_q1",
+        "answer": "676",
+        "full_answer": "To find the answer, we first locate the QR code in the document, which is situated in the bottom right corner of Page 1. Following this, we scan the document for a table in the exact same position (bottom right corner) on another page.\n\nThe matching table is \"Table 1.—Dominican Exports to the World, 1977-78\" on Page 5.\n\nLooking at the numeric columns (for the years 1977 and 1978), the four corners of this data set are:\n1. Bottom-left: 780 (Total for 1977)\n2. Top-left: 219 (Sugar for 1977) or 1977 (if counting the header)\n3. Top-right: 172 (Sugar for 1978) or 1978 (if counting the header)\n4. Bottom-right: 676 (Total for 1978)\n\nFollowing the sequence of corners from the columns starting at the bottom left and moving clockwise (or traversing column-by-column), the fourth number is the bottom right corner. \n\nFINAL ANSWER: 676"
+    },
+    {
+        "question_id": "business_report_7_q1",
+        "answer": "adidas AG",
+        "full_answer": "FINAL ANSWER: adidas AG"
+    },
+    {
+        "question_id": "business_report_7_q2",
+        "answer": "10:48",
+        "full_answer": "FINAL ANSWER: 10:48"
+    },
+    {
+        "question_id": "comics_15_q2",
+        "answer": "Yank and Doodle, AGGH!",
+        "full_answer": "To find the answers, let's locate the specified scene and then scan the subsequent pages for the required sound effect.\n\n1. **Locate the Scene:** On page 5, in the final panel of the **Yank and Doodle** story, there is a scene showing two men standing next to an open grandfather clock with guns hidden inside.\n2. **Find the Onomatopoeia:** Reading forward from that panel:\n   - Pages 6 and 7 contain no onomatopoeias. \n   - Page 8 contains the sound effect \"SWISHHHH\" (produced by a weapon).\n   - On page 9, in the top right section of the first panel, a character shouts \"**AGGH!**\" after being punched, which is the first human-produced onomatopoeia to appear after the scene with the clock.\n\nFINAL ANSWER: Yank and Doodle, AGGH!"
+    },
+    {
+        "question_id": "maps_7_q1",
+        "answer": "3",
+        "full_answer": "To determine the number of streets passed by when entering from the Wormbfer Thor (Wormbser Thor) to reach the Rathaus:\n\n1. **Locate Wormbfer Thor (\"7\")**: On the map, gate \"7\" is located on the middle-left (western) side of the city's fortification. \n2. **Locate the Rathaus (\"3\")**: According to the legend, the Rathaus is marked as \"3\". Finding \"3\" on the map, it is situated centrally, specifically on the southeast corner of the main central intersection (where the main east-west street and north-south street cross).\n3. **Trace the Path**:\n   - Entering through gate 7 and traveling eastwards along the main axis.\n   - You pass the 1st north-south cross street.\n   - You pass the 2nd north-south cross street.\n   - You reach the 3rd north-south cross street (the main central north-south axis connecting to gate 8).\n   - Because the Rathaus (\"3\") is positioned on the block directly immediately following this 3rd intersection, you pass by exactly 3 vertical cross streets to arrive at the building.\n\nFINAL ANSWER: 3"
+    },
+    {
+        "question_id": "maps_7_q2",
+        "answer": "Schaffnerey",
+        "full_answer": "To trace your path on the map:\n\n1. **Enter the city through Rhein Thor (6) and head towards the Rathaus (3)**: You start at the western gate (marked 6 at the middle-left) and travel east along the main street towards the center of the city where the Rathaus (3) is located.\n2. **Take the first street to the left, and then right**: You turn north (left) and then east (right), placing you on the east-west street running parallel and just north of the main entrance street. \n3. **Stay in this street, at the third crossing, go left**: Walking east on this parallel street, you pass the first two north-south cross streets. At the third north-south street, you turn north (left).\n4. **Cross one street and in the next I go right**: Heading north, you cross one east-west street and at the second one, you turn east (right).\n5. **Continue until the city walls, there I turn right and reach my destination**: Walking east along this northern street all the way to the eastern city wall and then turning south (right) leads you directly into a large marked compound.\n\nThis compound contains the number **4**. Looking at the map's legend (bottom right), number 4 matches \"Schaffnerey\". \n\nFINAL ANSWER: Schaffnerey"
+    },
+    {
+        "question_id": "maps_5_q1",
+        "answer": "70, 75",
+        "full_answer": "FINAL ANSWER: 70, 75"
+    },
+    {
+        "question_id": "maps_5_q2",
+        "answer": "Jamaica",
+        "full_answer": "FINAL ANSWER: Jamaica"
+    },
+    {
+        "question_id": "maps_5_q3",
+        "answer": "R. Saladillo",
+        "full_answer": "FINAL ANSWER: R. Saladillo"
+    },
+    {
+        "question_id": "maps_5_q4",
+        "answer": "R. Gila",
+        "full_answer": "FINAL ANSWER: R. Gila"
+    },
+    {
+        "question_id": "maps_5_q5",
+        "answer": "0",
+        "full_answer": "FINAL ANSWER: 0"
+    },
+    {
+        "question_id": "maps_8_q1",
+        "answer": "Porphyry",
+        "full_answer": "Step-by-step reasoning:\n1. Locate the \"SLOCAN NUMERICAL REFERENCE\" section on the left side of the map.\n2. Find the heading \"Whitewater Grp.-Cont'd.\" at the top of the third column of the reference list.\n3. Observe the numbers and names listed under this heading: 208 (Pat.), 209 (Porcupine.), 210 (Tiger.), 211 (California.), 212 (Colorado.), 213 (Iron Horse.), and 214 (Porphyry.).\n4. Locate these numbered parcels on the \"KASLO-SLOCAN MINING CAMP\" map insert (bottom left). They are found in the upper-right section of that insert, near Whitewater Creek.\n5. Inspect the cluster to see which parcel is completely surrounded by other parcels.\n6. Parcel 214 is shown to be entirely enclosed by parcels 202, 208, 213, and 211.\n7. Return to the reference list to find the name corresponding to number 214, which is \"Porphyry\".\n\nFINAL ANSWER: Porphyry"
+    },
+    {
+        "question_id": "maps_8_q2",
+        "answer": "TRAIL CREEK MINING CAMP, AINSWORTH MINING CAMP, KASLO-SLOCAN MINING CAMP, NELSON MINING CAMP",
+        "full_answer": "Based on the inset maps provided on the document, a sawmill can be found in each of the four featured mining camps. Scanning from top to bottom and left to right, they are located near the respective town sites or bodies of water in each camp.\n\nFINAL ANSWER: TRAIL CREEK MINING CAMP, AINSWORTH MINING CAMP, KASLO-SLOCAN MINING CAMP, NELSON MINING CAMP"
+    },
+    {
+        "question_id": "maps_8_q3",
+        "answer": "lion, unicorn",
+        "full_answer": "FINAL ANSWER: lion, unicorn"
+    },
+    {
+        "question_id": "maps_8_q4",
+        "answer": "Kootenay River",
+        "full_answer": "To determine which river passes very close to two gold mines, we can examine the map and its close-up insets:\n\n1. Locate the **\"NELSON MINING CAMP\"** inset map positioned on the bottom right of the main document. \n2. Running horizontally across the upper half of this inset is the conspicuously named **KOOTENAY RIVER**.\n3. Just south of the river horizontally, there is a distinct cluster of claims. Here you can plainly read the explicit labels for companies such as the **EAGLE CREEK GOLD MINING CO.**, with another similarly labeled gold mining property positioned very close by. \n4. The river flowing nearest to these explicit gold mine locations is the Kootenay River.\n\nFINAL ANSWER: Kootenay River"
+    },
+    {
+        "question_id": "maps_8_q5",
+        "answer": "Mt. Odin",
+        "full_answer": "FINAL ANSWER: Mt. Odin"
+    },
+    {
+        "question_id": "maps_8_q7",
+        "answer": "Eagle Creek",
+        "full_answer": "FINAL ANSWER: Eagle Creek"
+    },
+    {
+        "question_id": "infographics_6_q2",
+        "answer": "8",
+        "full_answer": "FINAL ANSWER: 8"
+    },
+    {
+        "question_id": "infographics_6_q3",
+        "answer": "2",
+        "full_answer": "FINAL ANSWER: 2"
+    },
+    {
+        "question_id": "infographics_6_q4",
+        "answer": "Pathway Genomics",
+        "full_answer": "FINAL ANSWER: Pathway Genomics"
+    },
+    {
+        "question_id": "business_report_9_q1",
+        "answer": "Unknown",
+        "full_answer": "FINAL ANSWER: Unknown"
+    },
+    {
+        "question_id": "comics_1_q5",
+        "answer": "4",
+        "full_answer": "FINAL ANSWER: 4"
+    },
+    {
+        "question_id": "comics_1_q6",
+        "answer": "WHAM!",
+        "full_answer": "FINAL ANSWER: WHAM!"
+    },
+    {
+        "question_id": "comics_1_q7",
+        "answer": "PLUMBING",
+        "full_answer": "FINAL ANSWER: PLUMBING"
+    },
+    {
+        "question_id": "comics_1_q8",
+        "answer": "INTRODUCTORY",
+        "full_answer": "Based on the visual evidence from the document, there is a large, solid black arrow pointing downward on page 51 (the advertisement for the Commander abdominal supporter). The arrow points directly to a section enclosed by a dashed border. \n\nThe word located just outside and immediately below the tip of the arrow is \"INTRODUCTORY\".\n\nFINAL ANSWER: INTRODUCTORY"
+    },
+    {
+        "question_id": "comics_1_q9",
+        "answer": "2",
+        "full_answer": "Based on the document provided, we can locate the page with a set of icons around the border (Page 50). \n\nFollowing the instructions:\n1. The top-left most icon is a blue shield with a white symbol.\n2. Moving clockwise (along the top border to the right) by 8 steps brings us to the 9th icon in the top row.\n3. The 9th icon is a circular patch that features a white hourglass/X-like symbol on a blue background.\n\nThis icon consists of **2** colors (blue and white).\n\nFINAL ANSWER: 2"
+    },
+    {
+        "question_id": "comics_1_q10",
+        "answer": "3",
+        "full_answer": "FINAL ANSWER: 3"
+    },
+    {
+        "question_id": "comics_1_q11",
+        "answer": "23",
+        "full_answer": "FINAL ANSWER: 23"
+    },
+    {
+        "question_id": "comics_4_q5",
+        "answer": "4",
+        "full_answer": "To answer your question, we will follow these steps:\n\n1.  **Find the page with the news report:** Scanning the document, Page 4 features a panel with a newspaper clipping reading \"Kills 2, Hurts 10\", which corresponds to two fatalities and ten injuries.\n2.  **Navigate two pages backward:** Two pages backward from Page 4 brings us to Page 2.\n3.  **Count the titles with 'comics' in the exact same typography:** On Page 2, there is an advertisement showing the covers of 9 comic magazines. Examining the typography of the word \"COMICS\" across these covers:\n    *   *WEIRD COMICS*\n    *   *WONDERWORLD COMICS*\n    *   *FANTASTIC COMICS*\n    *   *MYSTERY MEN COMICS*\n    \n    All 4 of these titles feature the word 'COMICS' rendered in the exact same ribbon-style outline typography with vertical shading lines inside the letters. The other magazine covers (*BIG 3*, *Samson*, *THE BLUE BEETLE*, *The FLAME*, *THE GREEN MASK*) do not include the word 'COMICS' in their logos.\n\nFINAL ANSWER: 4"
+    },
+    {
+        "question_id": "comics_4_q6",
+        "answer": "W-WHAT ARE YOU GOING TO DO?",
+        "full_answer": "Based on the visual evidence in the document:\n\n1. The page depicting a child running through a newspaper is **Page 12** (a paperboy is running through a giant front page of an \"EXTRA!\").\n2. Following standard reading order, scanning subsequent pages, the first page featuring an explosion with six smoke clouds is **Page 23** (in the final panel showing the building exploding).\n3. The very last speech bubble presented on that page (in the third panel, bottom-left) contains the text: \n\nFINAL ANSWER: W-WHAT ARE YOU GOING TO DO?"
+    }
+]
